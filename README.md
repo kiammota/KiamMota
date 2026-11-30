@@ -1,12 +1,12 @@
 # Kiam Mota
 
-**Backend & Systems Developer**
+**Backend & Systems Developer | Software Architecture**
 
 Brazil · [Email](mailto:somentekiam@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kiam-mota-3a1638356/)
 
-I develop backend systems, systems software, and developer tools.
+I build backend systems, systems software, and developer tools — focusing on performance, architecture, and well-engineered software.
 
-My work focuses on Go, C, C++, Rust and C#, with an interest in Linux, software architecture, infrastructure, and open-source development.
+My primary technologies are **Go, C, C++, Rust, and C#**. I'm particularly interested in Linux, infrastructure, software design, and low-level programming.
 
 <p align="center">
   <img height="160" src="https://github-stats-extended.vercel.app/api?username=KiamMota&show_icons=true&theme=dark&hide_border=true&rank_icon=github" />
