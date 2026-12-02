@@ -2,7 +2,7 @@
 
 **Backend & Systems Developer | Software Architecture**
 
-Brazil · [Email](mailto:somentekiam@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kiam-mota-3a1638356/)
+Brazil · [Email](mailto:kiammota.contato@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kiammota)
 
 I build backend systems, systems software, and developer tools — focusing on performance, architecture, and well-engineered software.
 
