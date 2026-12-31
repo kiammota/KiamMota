@@ -8,17 +8,6 @@ I build backend systems, systems software, and developer tools with a focus on p
 
 My interests include Linux, infrastructure, real-time systems, and low-level programming.
 
-## Technology Stack
-
-<p align="center">
-  <img height="55" src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" />
-  <img height="55" src="https://skillicons.dev/icons?i=go&theme=dark" alt="Go" />
-  <img height="55" src="https://skillicons.dev/icons?i=c&theme=dark" alt="C" />
-  <img height="55" src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++" />
-  <img height="55" src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#" />
-  <img height="55" src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" />
-  <img height="55" src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" />
-</p>
 
 ## GitHub Statistics
 
